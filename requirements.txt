@@ -1,0 +1,14 @@
+# BloodHound CE Converter — Dependencies
+# This tool uses only Python standard library modules.
+# No third-party packages are required.
+#
+# Minimum Python version: 3.10+
+# (Required for 'dict | None' and 'str | None' union type hints)
+#
+# Standard library modules used:
+#   - json
+#   - os
+#   - zipfile
+#   - shutil
+#   - argparse
+#   - sys
