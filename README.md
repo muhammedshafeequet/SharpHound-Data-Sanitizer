@@ -26,8 +26,8 @@ This tool fixes those schema mismatches automatically — including the `Session
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bloodhound-ce-converter.git
-cd bloodhound-ce-converter
+git clone https://github.com/muhammedshafeequet/SharpHound-Data-Sanitizer.git
+cd SharpHound-Data-Sanitizer
 ```
 
 That's it. No `pip install` needed.
